@@ -1,1 +1,10 @@
 /* Add CSS Styling */
+.container .text{
+    background-color: yellow;
+    color: red;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+
+    
+}
