@@ -1,1 +1,11 @@
 /* Add CSS Styling */
+button:nth-child(1){
+    background-color: black;
+    font-size: 30px;
+    color: white;
+}
+button:nth-child(2){
+    background-color: yellow;
+    font-size: 30px;
+    color: black;
+}
